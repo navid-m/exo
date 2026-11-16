@@ -2,7 +2,7 @@ val sdl    = use("sdl.sx")
 val stdio  = use("std/stdio")
 val string = use("std/string")
 
-val last_error: mut string.StringView = string.view(none, 0)
+val last_error: mut string.StringView = ""
 
 pub fn clear() void = {
     last_error = string.view(none, 0)
